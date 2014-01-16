@@ -1,1 +1,1 @@
-Welcome to the droidsec.github.io wiki!
+Welcome to the droidsec wiki!
