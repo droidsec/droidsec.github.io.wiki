@@ -4,6 +4,9 @@
 * [Procyon](https://bitbucket.org/mstrobel/procyon/wiki/Java%20Decompiler)
 * [DexInspector](http://zairon.wordpress.com/2012/12/04/dex-inspector-online/)
 * [Drozer](https://github.com/mwrlabs/drozer)
+* [ADBI] (https://github.com/crmulliner/adbi)
+* [Xposed] (https://github.com/rovo89/Xposed)
+* [Davlik-Obfuscator] (https://github.com/thuxnder/dalvik-obfuscator)
 * [dex2jar](https://code.google.com/p/dex2jar/)
 * [JEB] (http://www.android-decompiler.com/)
 * [Tapas] (https://github.com/Ucombinator/Tapas)
@@ -24,3 +27,5 @@
 * [Google Play Billing Hijack] (https://github.com/dschuermann/billing-hack)
 * [ZeroSMS] (https://github.com/virtualabs/ZeroSMS)
 * [ZipBugs] (https://github.com/Fuzion24/ZipArbitrage)
+* [AddJsif-Metasploit] (https://github.com/jduck/addjsif)
+
