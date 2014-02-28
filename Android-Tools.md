@@ -3,6 +3,7 @@
 * [ApkTool] (https://code.google.com/p/android-apktool/)
 * [Procyon](https://bitbucket.org/mstrobel/procyon/wiki/Java%20Decompiler)
 * [DexInspector](http://zairon.wordpress.com/2012/12/04/dex-inspector-online/)
+* [Volatility] (http://code.google.com/p/volatility/wiki/AndroidMemoryForensics)
 * [Drozer](https://github.com/mwrlabs/drozer)
 * [ADBI] (https://github.com/crmulliner/adbi)
 * [ManiTree] (https://github.com/antitree/manitree)
@@ -31,4 +32,8 @@
 * [ZeroSMS] (https://github.com/virtualabs/ZeroSMS)
 * [ZipBugs] (https://github.com/Fuzion24/ZipArbitrage)
 * [AddJsif-Metasploit] (https://github.com/jduck/addjsif)
+
+
+#### Application modification
+http://androidcracking.blogspot.com/p/antilvl_01.html
 
