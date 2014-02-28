@@ -5,6 +5,7 @@
 * [DexInspector](http://zairon.wordpress.com/2012/12/04/dex-inspector-online/)
 * [Drozer](https://github.com/mwrlabs/drozer)
 * [ADBI] (https://github.com/crmulliner/adbi)
+* [Drozer] (https://github.com/mwrlabs/drozer)
 * [Xposed] (https://github.com/rovo89/Xposed)
 * [Davlik-Obfuscator] (https://github.com/thuxnder/dalvik-obfuscator)
 * [dex2jar](https://code.google.com/p/dex2jar/)
