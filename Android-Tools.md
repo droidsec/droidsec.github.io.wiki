@@ -6,6 +6,9 @@
 * [Volatility] (http://code.google.com/p/volatility/wiki/AndroidMemoryForensics)
 * [Drozer](https://github.com/mwrlabs/drozer)
 * [ADBI] (https://github.com/crmulliner/adbi)
+* [DexInfo] (https://github.com/poliva/dexinfo)
+* [RootAdb] (https://github.com/poliva/rootadb)
+* [LDPreload] (https://github.com/poliva/ldpreloadhook)
 * [ManiTree] (https://github.com/antitree/manitree)
 * [Drozer] (https://github.com/mwrlabs/drozer)
 * [Xposed] (https://github.com/rovo89/Xposed)
@@ -25,15 +28,22 @@
  * [DEXTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/DEXTemplate.bt)
  * [ELFTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/ELFTemplate.bt)
  * [zImageTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/AndroidzImageTemplate.bt)
+* [TcpDumpHelper] (https://gist.github.com/dweinstein/8191709)
 
 #### Core System Exploit Tools
 * [SmsSpoof] (https://github.com/thomascannon/android-sms-spoof)
 * [Google Play Billing Hijack] (https://github.com/dschuermann/billing-hack)
 * [ZeroSMS] (https://github.com/virtualabs/ZeroSMS)
+* [AndroidReboot] (https://github.com/dweinstein/AndroidReboot)
 * [ZipBugs] (https://github.com/Fuzion24/ZipArbitrage)
 * [AddJsif-Metasploit] (https://github.com/jduck/addjsif)
+* [AndroidGDB] (https://github.com/darchons/android-gdb)
 
 
-#### Application modification
-http://androidcracking.blogspot.com/p/antilvl_01.html
+#### Application LevelStuff
+* [AntiLvl] (http://androidcracking.blogspot.com/p/antilvl_01.html)
+* [Androrat] (https://github.com/DesignativeDave/androrat)
 
+#Notes and tutorials
+[https://github.com/dweinstein/android_notes/wiki] (https://github.com/dweinstein/android_notes/wiki)
+[https://github.com/trevd/android] (https://github.com/trevd/android)
