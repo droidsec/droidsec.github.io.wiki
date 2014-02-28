@@ -7,6 +7,7 @@
 * [Drozer](https://github.com/mwrlabs/drozer)
 * [ADBI] (https://github.com/crmulliner/adbi)
 * [DexInfo] (https://github.com/poliva/dexinfo)
+* [AndroidBootImgTool] (https://github.com/trevd/android_external_bootimage_utils)
 * [RootAdb] (https://github.com/poliva/rootadb)
 * [LDPreload] (https://github.com/poliva/ldpreloadhook)
 * [ManiTree] (https://github.com/antitree/manitree)
@@ -43,6 +44,11 @@
 #### Application LevelStuff
 * [AntiLvl] (http://androidcracking.blogspot.com/p/antilvl_01.html)
 * [Androrat] (https://github.com/DesignativeDave/androrat)
+
+#### Bootloader/Radio Tools
+* [Heimdall] (https://github.com/Benjamin-Dobell/Heimdall)
+* [hbootdbg] (https://github.com/sogeti-esec-lab/hbootdbg/)
+
 
 #Notes and tutorials
 [https://github.com/dweinstein/android_notes/wiki] (https://github.com/dweinstein/android_notes/wiki)
