@@ -7,7 +7,20 @@
 * [dex2jar](https://code.google.com/p/dex2jar/)
 * [JEB] (http://www.android-decompiler.com/)
 * [Tapas] (https://github.com/Ucombinator/Tapas)
+* [Droid InjectSO] (https://github.com/windflyer/droid_injectso)
+* [PyADB] (https://github.com/cybojenix/PyAdb)
+* [AndBug] (https://github.com/swdunlop/AndBug)
+* [Smali] (https://github.com/JesusFreke/smali)
+* [dalvik-js] (https://github.com/jjfiv/dalvik-js)
+* [DexTools] (https://github.com/cryptax/dextools)
+* [AndroidBackupExtractor](https://github.com/nelenkov/android-backup-extractor)
 * [010Editor](http://www.sweetscape.com/download/download_010editor.html) in conjunction with the following templates;
  * [DEXTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/DEXTemplate.bt)
  * [ELFTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/ELFTemplate.bt)
  * [zImageTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/AndroidzImageTemplate.bt)
+
+#### Core System Exploit Tools
+* [SmsSpoof] (https://github.com/thomascannon/android-sms-spoof)
+* [Google Play Billing Hijack] (https://github.com/dschuermann/billing-hack)
+* [ZeroSMS] (https://github.com/virtualabs/ZeroSMS)
+* [ZipBugs] (https://github.com/Fuzion24/ZipArbitrage)
