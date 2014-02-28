@@ -11,6 +11,7 @@
 * [Davlik-Obfuscator] (https://github.com/thuxnder/dalvik-obfuscator)
 * [dex2jar](https://code.google.com/p/dex2jar/)
 * [JEB] (http://www.android-decompiler.com/)
+* [Introspy-Android] (https://github.com/iSECPartners/Introspy-Android)
 * [Tapas] (https://github.com/Ucombinator/Tapas)
 * [Droid InjectSO] (https://github.com/windflyer/droid_injectso)
 * [PyADB] (https://github.com/cybojenix/PyAdb)
