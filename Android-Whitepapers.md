@@ -3,6 +3,7 @@
 |       Title                       |     Notes    | Release Date | Authors |        Links               |
 | --------------------------------- | ------------ | ------------ | ------- | -------------------------- |
 | Android Forensics | Mobile Forensics World 2009  |  | Andrew Hoog | https://viaforensics.com/wpinstall/wp-content/uploads/2009/08/Android-Forensics-Andrew-Hoog-viaForensics.pdf |
+| Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  |  | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
 | Don't Root Robots | BSides Detroit 2011  |  | Jon Oberheide & Zach Lanier | https://jon.oberheide.org/files/bsides11-dontrootrobots.pdf |
 | A framework for on-device privilege escalation exploit execution on Android |   |  | Sebastian Höbarth & Rene Mayrhofer |http://www.mobilefactory.at/wordpress/wp-content/uploads/IWSSI2011-Android-Exploit-Framework-1.pdf https://www.mayrhofer.eu.org/downloads/presentations/2011-06-16_IWSSI_Android-Exploit-Framework.pdf |
 | Popping Shell on A(ndroid)RM Devices | BlackHat DC 2011  |  | ITZHAK AVRAHAM | https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham_ARM%20Exploitation-wp.2.0.pdf https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham-Popping_Android_Devices-Slides.pdf |
@@ -14,6 +15,7 @@
 | Dex Education: Practicing Safe Dex |              |         | Tim Strazzere | http://www.strazzere.com/papers/DexEducation-PracticingSafeDex.pdf |
 | Cracking Open the Phone: An Android Malware Automated Analysis Primer | RSA Conference 2012 |         | Armando Orozco & Grayson Milbourne | http://www.rsaconference.com/writable/presentations/file_upload/ht2-303.pdf |
 | Deceiving Permissions - Rules for Android Malware Detection | RSA Conference 2012 |         | Vanja Svajcer | http://www.rsaconference.com/writable/presentations/file_upload/mbs-210_svajcer.pdf |
+| UI Redressing Attacks on Android Devices | Black Hat Abu Dhabi 2012 |         | Marcus Niemietz | https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-slides.pdf https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-WP.pdf |
 | Reducing the Window of Opportunity for Android Malware | EICAR Conference | May 2012 | Axelle Apvrille & Tim Strazzere | http://www.fortiguard.com/files/slidesdroid.pdf |
 | Playing Hide and Seek with Dalvik Executables |  |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
 | Android Hax |  |  | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
