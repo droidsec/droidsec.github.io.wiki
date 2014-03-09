@@ -12,7 +12,7 @@
 | Exploiting Androids for Fun and Profit | HiTB KUL 2011  |  | Riley Hassell | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf |
 | Sleeping Android : Exploit through Dormant Permission Requests |  | 28th August 2012 | James Sellwood |http://www.escapades-in-security.com/files/sleeping_android_release.pdf |
 | Mobile Exploit Intelligence Project |              | 19th April 2012 | Dan Guido & Mike Arpaia | http://www.trailofbits.com/resources/mobile_eip-04-19-2012.pdf |
-| Dex Education: Practicing Safe Dex |              |         | Tim Strazzere | http://www.strazzere.com/papers/DexEducation-PracticingSafeDex.pdf |
+| Dex Education: Practicing Safe Dex | Black Hat USA 2012 | 26th July 2012 | Tim Strazzere | http://www.strazzere.com/papers/DexEducation-PracticingSafeDex.pdf |
 | Cracking Open the Phone: An Android Malware Automated Analysis Primer | RSA Conference 2012 |         | Armando Orozco & Grayson Milbourne | http://www.rsaconference.com/writable/presentations/file_upload/ht2-303.pdf |
 | Deceiving Permissions - Rules for Android Malware Detection | RSA Conference 2012 |         | Vanja Svajcer | http://www.rsaconference.com/writable/presentations/file_upload/mbs-210_svajcer.pdf |
 | UI Redressing Attacks on Android Devices | Black Hat Abu Dhabi 2012 |         | Marcus Niemietz | https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-slides.pdf https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-WP.pdf |
