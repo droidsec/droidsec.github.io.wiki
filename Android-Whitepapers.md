@@ -24,4 +24,5 @@
 | PatchDroid: Scalable Third-Party Security Patches for Android Devices |  |  | Collin Mulliner, Jon Oberheide, William Robertson & Engin Kirda | http://www.mulliner.org/collin/academic/publications/patchdroid.pdf |
 | Android OEM's applications (in)security and backdoors without permission |  |  | Andre Moulu | http://www.quarkslab.com/dl/Android-OEM-applications-insecurity-and-backdoors-without-permission.pdf |
 | Mapping & Evolution of Android Permissions | CounterMeasure 2012 |  | Zach Lanier & Andrew Reiter | http://www.countermeasure2012.com/presentations/LANIER_REITER.pdf |
+| Into The Droid - Gaining Access to Android User Data | Defcon 2012 |  | Thomas Cannon | https://www.defcon.org/images/defcon-20/dc-20-presentations/Cannon/DEFCON-20-Cannon-Into-The-Droid.pdf |
 | Mobile Analysis Kung Fu, Santoku Style | RSA Conference 2014 |  | Andrew Hoog & Sebastián Guerrero | http://www.rsaconference.com/writable/presentations/file_upload/anf-w03-mobile-analysis-kung-fu-santoku-style_v2.pdf |
