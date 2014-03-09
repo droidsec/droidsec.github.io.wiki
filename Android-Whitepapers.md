@@ -1,0 +1,24 @@
+#### Android Whitepapers
+
+|       Title                       |     Notes    | Release Date | Authors |        Links               |
+| --------------------------------- | ------------ | ------------ | ------- | -------------------------- |
+| Don't Root Robots | BSides Detroit 2011  |  | Jon Oberheide & Zach Lanier | https://jon.oberheide.org/files/bsides11-dontrootrobots.pdf |
+| A framework for on-device privilege escalation exploit execution on Android |   |  | Sebastian Höbarth & Rene Mayrhofer |http://www.mobilefactory.at/wordpress/wp-content/uploads/IWSSI2011-Android-Exploit-Framework-1.pdf https://www.mayrhofer.eu.org/downloads/presentations/2011-06-16_IWSSI_Android-Exploit-Framework.pdf |
+| Popping Shell on A(ndroid)RM Devices | BlackHat DC 2011  |  | ITZHAK AVRAHAM | https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham_ARM%20Exploitation-wp.2.0.pdf https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham-Popping_Android_Devices-Slides.pdf |
+| Sleeping Android : Exploit through Dormant Permission Requests | James Sellwood | 28th August 2012 |          |http://www.escapades-in-security.com/files/sleeping_android_release.pdf |
+| Yet Another Android Rootkit | Black Hat Abu Dhabi 2011 |  | Tsukasa Oi  | http://www.ffri.jp/assets/files/research/research_papers/yet-another-android-rootkit.pdf |
+| Mobile Exploit Intelligence Project |              | 19th April 2012 | Dan Guido & Mike Arpaia | http://www.trailofbits.com/resources/mobile_eip-04-19-2012.pdf |
+| Dex Education: Practicing Safe Dex |              |         | Tim Strazzere | http://www.strazzere.com/papers/DexEducation-PracticingSafeDex.pdf |
+| Reducing the Window of Opportunity for Android Malware | EICAR Conference | May 2012 | Axelle Apvrille & Tim Strazzere | http://www.fortiguard.com/files/slidesdroid.pdf |
+| Playing Hide and Seek with Dalvik Executables |  |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
+| Android: From Rooting to Pwning |  | July 2013 | Acexor | http://hackmiami.org/wp-content/uploads/2013/07/AndroidSec.pdf |
+| Android Hax |  |  | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
+| Exploiting Androids for Fun and Profit | HiTB KUL 2011  |  | Riley Hassell | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf |
+| ANDROID: ONE ROOT TO OWN THEM ALL | BlackHat USA 2013  |  | Jeff Forristal | https://media.blackhat.com/us-13/US-13-Forristal-Android-One-Root-to-Own-Them-All-Slides.pdf |
+| ABUSING WEB APIS THROUGH SCRIPTED ANDROID APPLICATIONS  | BlackHat USA 2013  |  | Daniel Peck | https://media.blackhat.com/us-13/US-13-Peck-Abusing-Web-APIs-Through-Scripted-Android-Applications-WP.pdf https://media.blackhat.com/us-13/US-13-Peck-Abusing-Web-APIs-Through-Scripted-Android-Applications-Slides.pdf |
+| How to Build a SpyPhone | BlackHat USA 2013  |  | Kevin McNamee | https://media.blackhat.com/us-13/US-13-McNamee-How-To-Build-a-SpyPhone-WP.pdf https://media.blackhat.com/us-13/US-13-McNamee-How-To-Build-a-SpyPhone-Slides.pdf |
+| Reversing and Auditing Android’s Proprietary Bits | Recon 2013  | 23rd June 2013 | Joshua J. Drake | http://recon.cx/2013/slides/Recon2013-Joshua%20J.%20Drake-Reversing%20and%20Auditing%20Android's%20Proprietary%20Bits-public.pdf |
+| Beating up on Android [Practical Android Attacks] | Infiltrate  |  | Bas Alberts & Massimiliano Oldani | http://www.infiltratecon.net/infiltrate/archives/Android_Attacks.pdf |
+| Anatomy of a Remote Kernel Exploit |  |  | Dan Rosenberg | http://vulnfactory.org/research/h2hc-remote.pdf |
+| PatchDroid: Scalable Third-Party Security Patches for Android Devices |  |  | Collin Mulliner, Jon Oberheide, William Robertson & Engin Kirda | http://www.mulliner.org/collin/academic/publications/patchdroid.pdf |
+| Android OEM's applications (in)security and backdoors without permission |  |  | Andre Moulu | http://www.quarkslab.com/dl/Android-OEM-applications-insecurity-and-backdoors-without-permission.pdf |
