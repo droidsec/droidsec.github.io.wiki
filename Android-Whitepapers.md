@@ -2,6 +2,7 @@
 
 |       Title                       |     Notes    | Release Date | Authors |        Links               |
 | --------------------------------- | ------------ | ------------ | ------- | -------------------------- |
+| Android Forensics | Mobile Forensics World 2009  |  | Andrew Hoog | https://viaforensics.com/wpinstall/wp-content/uploads/2009/08/Android-Forensics-Andrew-Hoog-viaForensics.pdf |
 | Don't Root Robots | BSides Detroit 2011  |  | Jon Oberheide & Zach Lanier | https://jon.oberheide.org/files/bsides11-dontrootrobots.pdf |
 | A framework for on-device privilege escalation exploit execution on Android |   |  | Sebastian Höbarth & Rene Mayrhofer |http://www.mobilefactory.at/wordpress/wp-content/uploads/IWSSI2011-Android-Exploit-Framework-1.pdf https://www.mayrhofer.eu.org/downloads/presentations/2011-06-16_IWSSI_Android-Exploit-Framework.pdf |
 | Popping Shell on A(ndroid)RM Devices | BlackHat DC 2011  |  | ITZHAK AVRAHAM | https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham_ARM%20Exploitation-wp.2.0.pdf https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham-Popping_Android_Devices-Slides.pdf |
@@ -22,3 +23,5 @@
 | Anatomy of a Remote Kernel Exploit |  |  | Dan Rosenberg | http://vulnfactory.org/research/h2hc-remote.pdf |
 | PatchDroid: Scalable Third-Party Security Patches for Android Devices |  |  | Collin Mulliner, Jon Oberheide, William Robertson & Engin Kirda | http://www.mulliner.org/collin/academic/publications/patchdroid.pdf |
 | Android OEM's applications (in)security and backdoors without permission |  |  | Andre Moulu | http://www.quarkslab.com/dl/Android-OEM-applications-insecurity-and-backdoors-without-permission.pdf |
+| Mapping & Evolution of Android Permissions | CounterMeasure 2012 |  | Zach Lanier & Andrew Reiter | http://www.countermeasure2012.com/presentations/LANIER_REITER.pdf |
+| Mobile Analysis Kung Fu, Santoku Style | RSA Conference 2014 |  | Andrew Hoog & Sebastián Guerrero | http://www.rsaconference.com/writable/presentations/file_upload/anf-w03-mobile-analysis-kung-fu-santoku-style_v2.pdf |
