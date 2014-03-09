@@ -20,7 +20,7 @@
 | UI Redressing Attacks on Android Devices | Black Hat Abu Dhabi 2012 |         | Marcus Niemietz | https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-slides.pdf https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-WP.pdf |
 | Reducing the Window of Opportunity for Android Malware | EICAR Conference | May 2012 | Axelle Apvrille & Tim Strazzere | http://www.fortiguard.com/files/slidesdroid.pdf |
 | Guns and Smoke to Defeat Mobile Malware | HashDays 2012 | November 2012 | Axelle Apvrille | http://www.fortiguard.com/files/hashdays.pdf |
-| Playing Hide and Seek with Dalvik Executables |  |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
+| Playing Hide and Seek with Dalvik Executables | Hacktivity 2013 |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
 | Android Hax |  |  | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
 | Beating up on Android [Practical Android Attacks] | Infiltrate 2011 |  | Bas Alberts & Massimiliano Oldani | http://www.infiltratecon.net/infiltrate/archives/Android_Attacks.pdf |
 | Anatomy of a Remote Kernel Exploit |  |  | Dan Rosenberg | http://vulnfactory.org/research/h2hc-remote.pdf |
