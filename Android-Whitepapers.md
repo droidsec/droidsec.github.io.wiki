@@ -3,6 +3,7 @@
 |       Title                       |     Notes    | Release Date | Authors |        Links               |
 | --------------------------------- | ------------ | ------------ | ------- | -------------------------- |
 | Android Forensics | Mobile Forensics World 2009  |  | Andrew Hoog | https://viaforensics.com/wpinstall/wp-content/uploads/2009/08/Android-Forensics-Andrew-Hoog-viaForensics.pdf |
+| Exploratory Android Surgery | Black Hat USA 2009  |  | Jesse Burns | http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-SLIDES.pdf |
 | Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  |  | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
 | Don't Root Robots | BSides Detroit 2011  |  | Jon Oberheide & Zach Lanier | https://jon.oberheide.org/files/bsides11-dontrootrobots.pdf |
 | A framework for on-device privilege escalation exploit execution on Android |   |  | Sebastian Höbarth & Rene Mayrhofer |http://www.mobilefactory.at/wordpress/wp-content/uploads/IWSSI2011-Android-Exploit-Framework-1.pdf https://www.mayrhofer.eu.org/downloads/presentations/2011-06-16_IWSSI_Android-Exploit-Framework.pdf |
@@ -11,7 +12,8 @@
 | Android: From Reversing to Decompilation | Black Hat Abu Dhabi 2011 |  | Anthony Desnos & Georoy Gueguen  | http://media.blackhat.com/bh-ad-11/Desnos/bh-ad-11-DesnosGueguen-Andriod-Reversing_to_Decompilation_WP.pdf  https://media.blackhat.com/bh-ad-11/Desnos/bh-ad-11-DesnosGueguen-Andriod-Reversing_to_Decompilation_Slides.pdf |
 | Exploiting Androids for Fun and Profit | HiTB KUL 2011  |  | Riley Hassell | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf |
 | Sleeping Android : Exploit through Dormant Permission Requests |  | 28th August 2012 | James Sellwood |http://www.escapades-in-security.com/files/sleeping_android_release.pdf |
-| Mobile Exploit Intelligence Project |              | 19th April 2012 | Dan Guido & Mike Arpaia | http://www.trailofbits.com/resources/mobile_eip-04-19-2012.pdf |
+| Mobile Exploit Intelligence Project |              | 19th April 2012 | Dan Guido & Mike Arpaia | http://www.trailofbits.com/resources/mobile_eip-04-19-2012.pdf https://media.blackhat.com/bh-eu-12/Guido/bh-eu-12-GuidoArpaia-Mobile_Exploit_Intelligence_Project.mp4 |
+| The Heavy Metal That Poisoned the Droid | Black Hat Europe 2012 |  | Tyrone Erasmus | https://media.blackhat.com/bh-eu-12/Erasmus/bh-eu-12-Erasmus-Heavy-Metal_Poisoned_Droid-WP.pdf https://media.blackhat.com/bh-eu-12/Erasmus/bh-eu-12-Erasmus-Heavy-Metal_Poisoned_Droid-Slides.pdf https://media.blackhat.com/bh-eu-12/Erasmus/bh-eu-12-Erasmus-Heavy_Metal_That_Posioned_Droid.mp4 |
 | Dex Education: Practicing Safe Dex | Black Hat USA 2012 | 26th July 2012 | Tim Strazzere | http://www.strazzere.com/papers/DexEducation-PracticingSafeDex.pdf |
 | Cracking Open the Phone: An Android Malware Automated Analysis Primer | RSA Conference 2012 |         | Armando Orozco & Grayson Milbourne | http://www.rsaconference.com/writable/presentations/file_upload/ht2-303.pdf |
 | Deceiving Permissions - Rules for Android Malware Detection | RSA Conference 2012 |         | Vanja Svajcer | http://www.rsaconference.com/writable/presentations/file_upload/mbs-210_svajcer.pdf |
@@ -28,6 +30,8 @@
 | Android: From Rooting to Pwning |  | July 2013 | Acexor | http://hackmiami.org/wp-content/uploads/2013/07/AndroidSec.pdf |
 | THE DROID EXPLOITATION SAGA | RSA Asia-Pacific Conference 2013 |  | ADITYA GUPTA & SUBHO HALDER | https://www.rsaconference.com/writable/presentations/file_upload/mbs-t01_final_v2.pdf |
 | How to Build a SpyPhone | BlackHat USA 2013  |  | Kevin McNamee | https://media.blackhat.com/us-13/US-13-McNamee-How-To-Build-a-SpyPhone-WP.pdf https://media.blackhat.com/us-13/US-13-McNamee-How-To-Build-a-SpyPhone-Slides.pdf |
+| Lets Play Applanting | BlackHat Europe 2013  |  | Ajit Hatti | https://media.blackhat.com/eu-13/briefings/Hatti/bh-eu-13-lets-play-hatti-wp.pdf https://media.blackhat.com/eu-13/briefings/Hatti/bh-eu-13-lets-play-hatti-slides.pdf |
+| Off Grid communications with Android | BlackHat Europe 2013  |  | Josh Thomas | https://media.blackhat.com/eu-13/briefings/Thomas/bh-eu-13-off-grid-communication-wp.pdf https://media.blackhat.com/eu-13/briefings/Thomas/bh-eu-13-off-grid-communication-slides.pdf |
 | ANDROID: ONE ROOT TO OWN THEM ALL | BlackHat USA 2013  |  | Jeff Forristal | https://media.blackhat.com/us-13/US-13-Forristal-Android-One-Root-to-Own-Them-All-Slides.pdf |
 | ABUSING WEB APIS THROUGH SCRIPTED ANDROID APPLICATIONS  | BlackHat USA 2013  |  | Daniel Peck | https://media.blackhat.com/us-13/US-13-Peck-Abusing-Web-APIs-Through-Scripted-Android-Applications-WP.pdf https://media.blackhat.com/us-13/US-13-Peck-Abusing-Web-APIs-Through-Scripted-Android-Applications-Slides.pdf |
 | Reversing and Auditing Android’s Proprietary Bits | Recon 2013  | 23rd June 2013 | Joshua J. Drake | http://recon.cx/2013/slides/Recon2013-Joshua%20J.%20Drake-Reversing%20and%20Auditing%20Android's%20Proprietary%20Bits-public.pdf |
