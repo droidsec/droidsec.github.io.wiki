@@ -26,3 +26,4 @@
 | Mapping & Evolution of Android Permissions | CounterMeasure 2012 |  | Zach Lanier & Andrew Reiter | http://www.countermeasure2012.com/presentations/LANIER_REITER.pdf |
 | Into The Droid - Gaining Access to Android User Data | Defcon 2012 |  | Thomas Cannon | https://www.defcon.org/images/defcon-20/dc-20-presentations/Cannon/DEFCON-20-Cannon-Into-The-Droid.pdf |
 | Mobile Analysis Kung Fu, Santoku Style | RSA Conference 2014 |  | Andrew Hoog & Sebastián Guerrero | http://www.rsaconference.com/writable/presentations/file_upload/anf-w03-mobile-analysis-kung-fu-santoku-style_v2.pdf |
+| Beginners Guide to Reverse Engineering Android Apps | RSA Conference 2014 |  | Pau Oliva Fora | http://www.rsaconference.com/writable/presentations/file_upload/stu-w02b-beginners-guide-to-reverse-engineering-android-apps.pdf |
