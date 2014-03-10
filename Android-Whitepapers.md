@@ -17,6 +17,9 @@
 | Exploiting Androids for Fun and Profit | HiTB KUL 2011  |  | Riley Hassell | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf |
 | Android - Bytecode Obfuscation bringing x86 fuckups to dalvik |  | | Patrick Schulz | http://www.sec.t-labs.tu-berlin.de/spring/content/spring7_14_slides_schulz.pdf |
 | Android Application Reverse Engineering & Defenses |  |  | Patrick Schulz & Felix Matenaar | http://bluebox.com/wp-content/uploads/2013/05/AndroidREnDefenses201305.pdf |
+| Detecting Repackaged Smartphone Applications in Third-Party Android Marketplaces | CODASPY 2012 |  | Wu Zhou, Yajin Zhou, Xuxian Jiang & Peng Ning | http://www.csc.ncsu.edu/faculty/jiang/pubs/CODASPY12.pdf |
+| Dissecting Android Malware: Characterization and Evolution | Oakland 2012 |  | Yajin Zhou & Xuxian Jiang | http://www.csc.ncsu.edu/faculty/jiang/pubs/OAKLAND12.pdf |
+| RiskRanker: Scalable and Accurate Zero-day Android Malware Detection | MOBISYS 2012 |  | Michael Grace, Yajin Zhou, Qiang Zhang, Shihong Zou & Xuxian Jiang | http://www.cs.ncsu.edu/faculty/jiang/pubs/MOBISYS12.pdf |
 | Sleeping Android : Exploit through Dormant Permission Requests |  | 28th August 2012 | James Sellwood | http://www.escapades-in-security.com/files/sleeping_android_release.pdf |
 | Mobile Exploit Intelligence Project |              | 19th April 2012 | Dan Guido & Mike Arpaia | http://www.trailofbits.com/resources/mobile_eip-04-19-2012.pdf https://media.blackhat.com/bh-eu-12/Guido/bh-eu-12-GuidoArpaia-Mobile_Exploit_Intelligence_Project.mp4 |
 | The Heavy Metal That Poisoned the Droid | Black Hat Europe 2012 |  | Tyrone Erasmus | https://media.blackhat.com/bh-eu-12/Erasmus/bh-eu-12-Erasmus-Heavy-Metal_Poisoned_Droid-WP.pdf https://media.blackhat.com/bh-eu-12/Erasmus/bh-eu-12-Erasmus-Heavy-Metal_Poisoned_Droid-Slides.pdf https://media.blackhat.com/bh-eu-12/Erasmus/bh-eu-12-Erasmus-Heavy_Metal_That_Posioned_Droid.mp4 |
@@ -26,6 +29,7 @@
 | UI Redressing Attacks on Android Devices | Black Hat Abu Dhabi 2012 |         | Marcus Niemietz | https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-slides.pdf https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-WP.pdf |
 | Reducing the Window of Opportunity for Android Malware | EICAR Conference | May 2012 | Axelle Apvrille & Tim Strazzere | http://www.fortiguard.com/files/slidesdroid.pdf |
 | Guns and Smoke to Defeat Mobile Malware | HashDays 2012 | November 2012 | Axelle Apvrille | http://www.fortiguard.com/files/hashdays.pdf |
+| Fast, Scalable Detection of “Piggybacked” Mobile Applications | CODASPY 2013 |  | Wu Zhou, Yajin Zhou, Michael Grace, Xuxian Jiang & Shihong Zou | http://www.csc.ncsu.edu/faculty/jiang/pubs/CODASPY13.pdf |
 | Playing Hide and Seek with Dalvik Executables | Hacktivity 2013 |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
 | Android Hax |  |  | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
 | Anatomy of a Remote Kernel Exploit |  |  | Dan Rosenberg | http://vulnfactory.org/research/h2hc-remote.pdf |
