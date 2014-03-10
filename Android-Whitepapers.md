@@ -59,6 +59,8 @@
 | DEX EDUCATION 201 ANTI-EMULATION | HITCON 2013 | 19th July 2013 | Tim Strazzere | http://hitcon.org/2013/download/Tim%20Strazzere%20-%20DexEducation.pdf |
 | Droid Rage - Android exploitation on steroids | EkoParty 2013 |  | Pablo Sole & Agustin Gianni | http://ekoparty.org/archive/2013/charlas/Gianni_droid_rage.pdf |
 | Android Security Vulnerabilities and Exploits | XDA Devcon 2013 |  | Justin Case | http://forum.xda-developers.com/attachment.php?attachmentid=2182689&d=1376275794 http://www.youtube.com/watch?v=NUGwVUU61Vg |
+| Structural Detection of Android Malware using Embedded Call Graphs | AiSec 2013 |  | Hugo Gascon, Fabian Yamaguchi, Daniel Arp & Konrad Rieck | http://filepool.informatik.uni-goettingen.de/publication/sec//2013b-aisec.pdf |
 | Mobile Analysis Kung Fu, Santoku Style | RSA Conference 2014 |  | Andrew Hoog & Sebastián Guerrero | http://www.rsaconference.com/writable/presentations/file_upload/anf-w03-mobile-analysis-kung-fu-santoku-style_v2.pdf |
 | Beginners Guide to Reverse Engineering Android Apps | RSA Conference 2014 |  | Pau Oliva Fora | http://www.rsaconference.com/writable/presentations/file_upload/stu-w02b-beginners-guide-to-reverse-engineering-android-apps.pdf |
 | Reverse Engineering, Pentesting and Hardening of Android Apps | DroidCon 2014 |  | Marco Grassi | https://speakerd.s3.amazonaws.com/presentations/25bc54e0728001318b20063debaef239/DroidconIT2014.pdf |
+| DREBIN: Effective and Explainable Detection of Android Malware in Your Pocket | NDSS 2014 |  | Daniel Arp, Michael Spreitzenbarth, Malte Hubner, Hugo Gascon & Konrad Rieck | http://filepool.informatik.uni-goettingen.de/publication/sec//2014-ndss.pdf |
