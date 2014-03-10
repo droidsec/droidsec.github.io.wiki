@@ -30,6 +30,7 @@
 | Cracking Open the Phone: An Android Malware Automated Analysis Primer | RSA Conference 2012 |         | Armando Orozco & Grayson Milbourne | http://www.rsaconference.com/writable/presentations/file_upload/ht2-303.pdf |
 | Deceiving Permissions - Rules for Android Malware Detection | RSA Conference 2012 |         | Vanja Svajcer | http://www.rsaconference.com/writable/presentations/file_upload/mbs-210_svajcer.pdf |
 | UI Redressing Attacks on Android Devices | Black Hat Abu Dhabi 2012 |         | Marcus Niemietz | https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-slides.pdf https://media.blackhat.com/ad-12/Niemietz/bh-ad-12-androidmarcus_niemietz-WP.pdf |
+| Tackling the Android Challenge | RuxconBreakpoint 2012 |  | Joshua J. Drake | http://2012.ruxconbreakpoint.com/assets/Uploads/bpx/Tackling%20the%20Android%20Challenge.pptx |
 | Reducing the Window of Opportunity for Android Malware | EICAR Conference | May 2012 | Axelle Apvrille & Tim Strazzere | http://www.fortiguard.com/files/slidesdroid.pdf |
 | Guns and Smoke to Defeat Mobile Malware | HashDays 2012 | November 2012 | Axelle Apvrille | http://www.fortiguard.com/files/hashdays.pdf |
 | Mapping & Evolution of Android Permissions | CounterMeasure 2012 |  | Zach Lanier & Andrew Reiter | http://www.countermeasure2012.com/presentations/LANIER_REITER.pdf |
