@@ -6,7 +6,9 @@
 | Exploratory Android Surgery | Black Hat USA 2009  |  | Jesse Burns | http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-SLIDES.pdf |
 | Reconstructing Dalvik applications | HiTB Dubai 2010  |  | Marc Schonefeld | http://conference.hitb.org/hitbsecconf2010dxb/materials/D2%20-%20Marc%20Schonefeld%20-%20undx2.pdf |
 | Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  |  | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
+| Taming Information-Stealing Smartphone Applications (on Android) |  |  | Yajin Zhou, Xinwen Zhang, Xuxian Jiang & Vincent W. Freeh | http://www.cs.ncsu.edu/faculty/jiang/pubs/TRUST11.pdf |
 | Don't Root Robots | BSides Detroit 2011  |  | Jon Oberheide & Zach Lanier | https://jon.oberheide.org/files/bsides11-dontrootrobots.pdf |
+| Beating up on Android [Practical Android Attacks] | Infiltrate 2011 |  | Bas Alberts & Massimiliano Oldani | http://www.infiltratecon.net/infiltrate/archives/Android_Attacks.pdf |
 | A framework for on-device privilege escalation exploit execution on Android |   |  | Sebastian Höbarth & Rene Mayrhofer |http://www.mobilefactory.at/wordpress/wp-content/uploads/IWSSI2011-Android-Exploit-Framework-1.pdf https://www.mayrhofer.eu.org/downloads/presentations/2011-06-16_IWSSI_Android-Exploit-Framework.pdf |
 | Popping Shell on A(ndroid)RM Devices | BlackHat DC 2011  |  | ITZHAK AVRAHAM | https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham_ARM%20Exploitation-wp.2.0.pdf https://media.blackhat.com/bh-dc-11/Avraham/BlackHat_DC_2011_Avraham-Popping_Android_Devices-Slides.pdf |
 | Yet Another Android Rootkit | Black Hat Abu Dhabi 2011 |  | Tsukasa Oi  | https://media.blackhat.com/bh-ad-11/Oi/bh-ad-11-Oi-Android_Rootkit-WP.pdf https://media.blackhat.com/bh-ad-11/Oi/bh-ad-11-Oi-Android_Rootkit-Slides.pdf |
@@ -26,12 +28,12 @@
 | Guns and Smoke to Defeat Mobile Malware | HashDays 2012 | November 2012 | Axelle Apvrille | http://www.fortiguard.com/files/hashdays.pdf |
 | Playing Hide and Seek with Dalvik Executables | Hacktivity 2013 |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
 | Android Hax |  |  | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
-| Beating up on Android [Practical Android Attacks] | Infiltrate 2011 |  | Bas Alberts & Massimiliano Oldani | http://www.infiltratecon.net/infiltrate/archives/Android_Attacks.pdf |
 | Anatomy of a Remote Kernel Exploit |  |  | Dan Rosenberg | http://vulnfactory.org/research/h2hc-remote.pdf |
 | PatchDroid: Scalable Third-Party Security Patches for Android Devices |  |  | Collin Mulliner, Jon Oberheide, William Robertson & Engin Kirda | http://www.mulliner.org/collin/academic/publications/patchdroid.pdf |
 | Android OEM's applications (in)security and backdoors without permission |  |  | Andre Moulu | http://www.quarkslab.com/dl/Android-OEM-applications-insecurity-and-backdoors-without-permission.pdf |
 | Mapping & Evolution of Android Permissions | CounterMeasure 2012 |  | Zach Lanier & Andrew Reiter | http://www.countermeasure2012.com/presentations/LANIER_REITER.pdf |
 | Into The Droid - Gaining Access to Android User Data | Defcon 2012 |  | Thomas Cannon | https://www.defcon.org/images/defcon-20/dc-20-presentations/Cannon/DEFCON-20-Cannon-Into-The-Droid.pdf |
+| The Impact of Vendor Customizations on Android Security | Computer and Communications Security 2013 |  | Lei Wu, Michael Grace, Yajin Zhou, Chiachih Wu & Xuxian Jiang | http://www.cs.ncsu.edu/faculty/jiang/pubs/CCS13.pdf |
 | An Android Hacker's Journey: Challenges in Android Security Research | CanSecWest 2013 |  | Joshua J. Drake | https://cansecwest.com/slides/2013/An%20Android%20Hacker's%20Journey-%20Challenges%20in%20Android%20Security%20Research.pptx |
 | Nifty stuff that you can still do with Android | HES 2013 | 2nd May 2013 | Xavier 'xEU' Martin | http://2013.hackitoergosum.org/presentations/Day1-05.Nifty%20stuff%20that%20you%20can%20still%20do%20with%20Android%20by%20Xavier%20Martin.pdf |
 | Android: From Rooting to Pwning |  | July 2013 | Acexor | http://hackmiami.org/wp-content/uploads/2013/07/AndroidSec.pdf |
