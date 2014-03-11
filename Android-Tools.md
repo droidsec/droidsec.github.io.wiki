@@ -11,7 +11,6 @@
 * [RootAdb] (https://github.com/poliva/rootadb)
 * [LDPreload] (https://github.com/poliva/ldpreloadhook)
 * [ManiTree] (https://github.com/antitree/manitree)
-* [Drozer] (https://github.com/mwrlabs/drozer)
 * [Xposed] (https://github.com/rovo89/Xposed)
 * [Davlik-Obfuscator] (https://github.com/thuxnder/dalvik-obfuscator)
 * [dex2jar](https://code.google.com/p/dex2jar/)
