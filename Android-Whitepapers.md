@@ -57,6 +57,7 @@
 | Defeating the protection mechanism on Android platform | PacSec 2013  |  | Tim Xia | http://pacsec.jp/psj13/psj2013-day2_Xia_Defeating_App%20protections_on_Android.pptx.pdf |
 | Defeating Security Enhancements (SE) for Android | Defcon 2013 |  | Pau Oliva Fora | https://www.defcon.org/images/defcon-21/dc-21-presentations/Fora/DEFCON-21-Fora-Defeating-SEAndroid.pdf |
 | Playing Hide and Seek with Dalvik Executables | Hack.Lu 2013 | October 2013 | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Slides.pdf |
+| TraceDroid: A Fast and Complete Android Method Tracer | HiTB KUL 2013  |  | Victor van der Veen | http://conference.hitb.org/hitbsecconf2013kul/materials/D2T2%20-%20Victor%20van%20der%20Veen%20-%20A%20Fast%20and%20Complete%20Android%20Method%20Tracer.pdf |
 | Abusing Dalvik Beyond Recognition | Hack.Lu 2013 | October 2013 | Jurriaan Bremer | http://archive.hack.lu/2013/AbusingDalvikBeyondRecognition.pdf |
 | Android: Game of Obfuscation | H2HC 2013 |  | Jurriaan Bremer & Rodrigo Chiossi | http://androidxref.com/files/bremer_chiossi_h2hc2013.pdf |
 | Automated Analysis and Deobfuscation of Android Apps & Malware | AthCon 2013 |  | Jurriaan Bremer | http://jbremer.org/wp-posts/athcon.pdf |
