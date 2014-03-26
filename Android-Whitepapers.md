@@ -18,7 +18,12 @@
 | Yet Another Android Rootkit | Black Hat Abu Dhabi 2011 |  | Tsukasa Oi  | https://media.blackhat.com/bh-ad-11/Oi/bh-ad-11-Oi-Android_Rootkit-WP.pdf https://media.blackhat.com/bh-ad-11/Oi/bh-ad-11-Oi-Android_Rootkit-Slides.pdf |
 | How Security is Broken? : Android Internals and Malware Infection Possibility | PacSec 2011 |  | Tsukasa Oi  | http://pacsec.jp/psj11/PacSec2011_How-Security-is-Broken_en.pdf |
 | Android: From Reversing to Decompilation | Black Hat Abu Dhabi 2011 |  | Anthony Desnos & Georoy Gueguen  | http://media.blackhat.com/bh-ad-11/Desnos/bh-ad-11-DesnosGueguen-Andriod-Reversing_to_Decompilation_WP.pdf  https://media.blackhat.com/bh-ad-11/Desnos/bh-ad-11-DesnosGueguen-Andriod-Reversing_to_Decompilation_Slides.pdf |
-| Exploiting Androids for Fun and Profit | HiTB KUL 2011  |  | Riley Hassell | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf |
+| Bypassing the Android Permission Model | Hack In Paris 2011 |  | Georgia Weidman | http://hackinparis.com/slides/hip2k12/Georgia-androidpermissions.pdf |
+| "I Know Kung-Fu!": Analyzing Mobile Malware | HiTB KUL 2011 |  | Alex Kirk | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Alex%20Kirk%20-%20Mobile%20Malware%20Analysis.pdf |
+| Reversing Android Malware | HiTB KUL 2011 |  | Mahmud Ab Rahman | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Mahmud%20Ab%20Rahman%20-%20Reverse%20Engineering%20Android%20Malware.pdf |
+| Exploiting Androids for Fun and Profit | HiTB KUL 2011 |  | Riley Hassell | http://conference.hitb.org/hitbsecconf2011kul/materials/D1T1%20-%20Riley%20Hassell%20-%20Exploiting%20Androids%20for%20Fun%20and%20Profit.pdf |
+| Blackbox Android | HiTB KUL 2011 |  | Marc Blanchou & Mathew Solnik | http://conference.hitb.org/hitbsecconf2011kul/materials/D2T1%20-%20Marc%20Blanchou%20and%20Mathew%20Solnik%20-%20Blackbox%20Android.pdf |
+| Popping Shell on A(ndroid)RM Devices | HiTB AMS 2011 |  | Itzhak (Zuk) Avraham | http://conference.hitb.org/hitbsecconf2011ams/materials/D1T3%20-%20Itzhak%20Zuk%20Avraham%20-%20Popping%20Shell%20On%20Android%20Devices.pdf |
 | Android - Bytecode Obfuscation bringing x86 fuckups to dalvik |  | | Patrick Schulz | http://www.sec.t-labs.tu-berlin.de/spring/content/spring7_14_slides_schulz.pdf |
 | Android Application Reverse Engineering & Defenses |  |  | Patrick Schulz & Felix Matenaar | http://bluebox.com/wp-content/uploads/2013/05/AndroidREnDefenses201305.pdf |
 | Detecting Repackaged Smartphone Applications in Third-Party Android Marketplaces | CODASPY 2012 |  | Wu Zhou, Yajin Zhou, Xuxian Jiang & Peng Ning | http://www.csc.ncsu.edu/faculty/jiang/pubs/CODASPY12.pdf |
