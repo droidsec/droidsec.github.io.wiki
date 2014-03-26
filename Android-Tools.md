@@ -42,6 +42,10 @@
 * [AndroidGDB] (https://github.com/darchons/android-gdb)
 
 
+#### Virtual Machines
+* [Android-vm](https://github.com/dweinstein/android-vm) -- provisions ubuntu VM w/ ADT  & ADK with Vagrant
+
+
 #### Application LevelStuff
 * [AntiLvl] (http://androidcracking.blogspot.com/p/antilvl_01.html)
 * [Androrat] (https://github.com/DesignativeDave/androrat)
@@ -51,6 +55,6 @@
 * [hbootdbg] (https://github.com/sogeti-esec-lab/hbootdbg/)
 
 
-#Notes and tutorials
-[https://github.com/dweinstein/android_notes/wiki] (https://github.com/dweinstein/android_notes/wiki)
-[https://github.com/trevd/android] (https://github.com/trevd/android)
+# Notes and tutorials
+* [https://github.com/dweinstein/android_notes/wiki] (https://github.com/dweinstein/android_notes/wiki)
+* [https://github.com/trevd/android] (https://github.com/trevd/android)
