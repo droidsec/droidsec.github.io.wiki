@@ -57,12 +57,15 @@
 | Defeating the protection mechanism on Android platform | PacSec 2013  |  | Tim Xia | http://pacsec.jp/psj13/psj2013-day2_Xia_Defeating_App%20protections_on_Android.pptx.pdf |
 | Defeating Security Enhancements (SE) for Android | Defcon 2013 |  | Pau Oliva Fora | https://www.defcon.org/images/defcon-21/dc-21-presentations/Fora/DEFCON-21-Fora-Defeating-SEAndroid.pdf |
 | Playing Hide and Seek with Dalvik Executables | Hack.Lu 2013 | October 2013 | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Slides.pdf |
-| TraceDroid: A Fast and Complete Android Method Tracer | HiTB KUL 2013  |  | Victor van der Veen | http://conference.hitb.org/hitbsecconf2013kul/materials/D2T2%20-%20Victor%20van%20der%20Veen%20-%20A%20Fast%20and%20Complete%20Android%20Method%20Tracer.pdf |
 | Abusing Dalvik Beyond Recognition | Hack.Lu 2013 | October 2013 | Jurriaan Bremer | http://archive.hack.lu/2013/AbusingDalvikBeyondRecognition.pdf |
 | Android: Game of Obfuscation | H2HC 2013 |  | Jurriaan Bremer & Rodrigo Chiossi | http://androidxref.com/files/bremer_chiossi_h2hc2013.pdf |
 | Automated Analysis and Deobfuscation of Android Apps & Malware | AthCon 2013 |  | Jurriaan Bremer | http://jbremer.org/wp-posts/athcon.pdf |
 | Android DDI: Introduction to Dynamic Dalvik Instrumentation | HiTB KUL 2013 | October 2013 | Collin Mulliner | http://www.mulliner.org/android/feed/mulliner_dbi_hitb_kul2013.pdf |
+| TraceDroid: A Fast and Complete Android Method Tracer | HiTB KUL 2013  | October 2013 | Victor van der Veen | http://conference.hitb.org/hitbsecconf2013kul/materials/D2T2%20-%20Victor%20van%20der%20Veen%20-%20A%20Fast%20and%20Complete%20Android%20Method%20Tracer.pdf |
 | DEX EDUCATION 201 ANTI-EMULATION | HITCON 2013 | 19th July 2013 | Tim Strazzere | http://hitcon.org/2013/download/Tim%20Strazzere%20-%20DexEducation.pdf |
+| Android Hooking Attack | HITCON 2013 | 19th July 2013 | Minpyo Hong & Dongcheol Hong | http://hitcon.org/2013/download/[I2]%20Secret%20-%20AndroidHooking.pdf |
+| Review of Security Vulnerabilities on the Android Platform | HITCON 2013 | 19th July 2013 | Claud Xiao | http://hitcon.org/2013/download/[F1]%20Claud-HITCON2013-0709.pdf |
+| Escaping Android Dynamic Analysis; Chinese New Year Train Ticket Ordering Day | HITCON 2013 | 19th July 2013 | 趙閩 & 倪超 | http://hitcon.org/2013/download/[G1]%20%E8%B6%99%E6%95%8F%E5%80%AA%E8%B6%85,%E9%80%83%E9%9B%A2%E5%AE%89%E5%8D%93%E6%B4%9E%E5%8B%95%E6%85%8B%E6%AA%A2%E6%B8%AC,%20%E8%A8%82%E7%A5%A8%E5%8A%A9%E6%89%8B%E4%B8%80%E6%97%A5%E8%AB%87.pdf |
 | Droid Rage - Android exploitation on steroids | EkoParty 2013 |  | Pablo Sole & Agustin Gianni | http://ekoparty.org/archive/2013/charlas/Gianni_droid_rage.pdf |
 | Android Security Vulnerabilities and Exploits | XDA Devcon 2013 |  | Justin Case | http://forum.xda-developers.com/attachment.php?attachmentid=2182689&d=1376275794 http://www.youtube.com/watch?v=NUGwVUU61Vg |
 | Structural Detection of Android Malware using Embedded Call Graphs | AiSec 2013 |  | Hugo Gascon, Fabian Yamaguchi, Daniel Arp & Konrad Rieck | http://filepool.informatik.uni-goettingen.de/publication/sec//2013b-aisec.pdf |
