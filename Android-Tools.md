@@ -31,6 +31,7 @@
  * [ELFTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/ELFTemplate.bt)
  * [zImageTemplate](https://github.com/strazzere/010Editor-stuff/blob/master/Templates/AndroidzImageTemplate.bt)
 * [TcpDumpHelper] (https://gist.github.com/dweinstein/8191709)
+* [Android Pattern Lock Cracker] (https://github.com/sch3m4/androidpatternlock)
 
 #### Core System Exploit Tools
 * [SmsSpoof] (https://github.com/thomascannon/android-sms-spoof)
