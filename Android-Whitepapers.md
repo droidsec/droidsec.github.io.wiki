@@ -80,3 +80,4 @@
 | Beginners Guide to Reverse Engineering Android Apps | RSA Conference 2014 |  | Pau Oliva Fora | http://www.rsaconference.com/writable/presentations/file_upload/stu-w02b-beginners-guide-to-reverse-engineering-android-apps.pdf |
 | Reverse Engineering, Pentesting and Hardening of Android Apps | DroidCon 2014 |  | Marco Grassi | https://speakerd.s3.amazonaws.com/presentations/25bc54e0728001318b20063debaef239/DroidconIT2014.pdf |
 | DREBIN: Effective and Explainable Detection of Android Malware in Your Pocket | NDSS 2014 |  | Daniel Arp, Michael Spreitzenbarth, Malte Hubner, Hugo Gascon & Konrad Rieck | http://filepool.informatik.uni-goettingen.de/publication/sec//2014-ndss.pdf |
+| Pentesting Android Applications | Confraria Segurança PT 5/2014  | May 2014  | Cláudio André | http://www.slideshare.net/clviper/pentesting-android-applications |
