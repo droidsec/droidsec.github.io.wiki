@@ -92,6 +92,8 @@
 | DIVILAR: Diversifying Intermediate Language for Anti-Repackaging on Android Platform | CODASPY 2014  | March 2014  | Wu Zhou, Zhi Wang, Yajin Zhou and Xuxian Jiang | http://yajin.org/papers/codaspy14_divilar.pdf |
 | Systematic Audit of Thirty-Party Android Phones | CODASPY 2014  | March 2014  | Michael Mitchell, Guanyu Tian and Zhi Wang | http://www.cs.fsu.edu/~zwang/files/codaspy14_1.pdf |
 | DroidBarrier: Know What is Executing on Your Android | CODASPY 2014  | March 2014  | Hussain Almohri, Danfeng Yao and Dennis Kafura | http://people.cs.vt.edu/danfeng/papers/spy008-almohri.pdf |
+| Rage Against the Virtual Machine: Hindering Dynamic Analysis of Android Malware | EuroSec 2014  | 13th April 2014  | Thanasis Petsas, Giannis Voyatzis, Elias Athanasopoulos, Sotiris Ioannidis, 
+Michalis Polychronakis | http://www.syssec-project.eu/m/documents/eurosec14/RATVM.pdf http://users.ics.forth.gr/~elathan/papers/eurosec14.pdf |
 | Pentesting Android Applications | Confraria Segurança PT 5/2014  | May 2014  | Cláudio André | http://www.slideshare.net/clviper/pentesting-android-applications |
 | From Zygote to Morula: Fortifying Weakened ASLR on Android  | Oakland 2014 | May 2014  | Byoungyoung Lee, Long Lu, Tielei Wang, Taesoo Kim, Wenke Lee | http://www.cc.gatech.edu/~blee303/paper/morula.pdf |
 | Upgrading Your Android, Elevating My Malware: Privilege Escalation Through Mobile OS Updating  | Oakland 2014 | May 2014  | Luyi Xing, Xiaorui Pan, Rui Wang, Kan Yuan, XiaoFeng Wang | http://www.informatics.indiana.edu/xw7/papers/privilegescalationthroughandroidupdating.pdf |
