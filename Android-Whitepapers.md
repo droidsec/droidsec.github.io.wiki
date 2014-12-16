@@ -133,6 +133,7 @@ Michalis Polychronakis | http://www.syssec-project.eu/m/documents/eurosec14/RATV
 | root 的黑白事儿 | 「Android root 技术沙龙」 2014 | 23rd August 2014 | Mick | http://vdisk.weibo.com/s/annw3IyXNHHat |
 | root技术与Android应用开发 | 「Android root 技术沙龙」 2014 | 23rd August 2014 | 涂勇策 | http://vdisk.weibo.com/s/annw3IyXNHGMT |
 | 瞬间爆炸！Root掉你的手机 | 「Android root 技术沙龙」 2014 | 23rd August 2014 | 申迪 | http://vdisk.weibo.com/s/annw3IyXNHGMM |
+| Bypassing wifi pay-walls with Android  | RootedCon 2014 | 19th-20th September 2014 | Pau Oliva Fora | http://www.slideshare.net/rootedcon/pau-olivafora-rootedcon2014 |
 | A distributed approach to malware analysis | BruCON 0x06 - 2014 | 25th-26th September 2014 | Daan Raman | https://speakerdeck.com/nviso/a-distributed-approach-to-malware-analysis-brucon-0x06-daan-raman https://speakerd.s3.amazonaws.com/presentations/7fd55e002ab5013264af0601935acf54/A_distributed_approach_to_malware_analysis_vFINAL_Distribute.pdf |
 | Advanced Tracing and Monitoring of Android Applications | Hacktivity 2014 | 10th-11th October 2014 | Zsombor Kovács penetration tester, Gergő Köpenczei | https://www.hacktivity.com/en/downloads/archives/361/ |
 | Enter The Snapdragon! | Hacktivity 2014 | 10th-11th October 2014 | Daniel Komaromy | https://www.hacktivity.com/en/downloads/archives/319/ |
