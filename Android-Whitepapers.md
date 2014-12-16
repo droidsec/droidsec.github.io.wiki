@@ -132,3 +132,4 @@ Michalis Polychronakis | http://www.syssec-project.eu/m/documents/eurosec14/RATV
 | Hey, we catch you - dynamic analysis of Android applications | PacSec Japan 2014 | 12th-13th November 2014 | Wenjun Hu | https://pacsec.jp/psj14/PSJ2014_Wenjun_Hey-%20We%20Catch%20You%20-%20Dynamic%20Analysis%20of%20Android%20Applications.pdf |
 | Steroids for your App Security Assessment | ZeroNights 2014 | 13th-14th November 2014 | Marco Grassi | http://2014.zeronights.org/assets/files/slides/grassi.pdf |
 | Racing with DROIDS | ZeroNights 2014 | 13th-14th November 2014 | Peter Hlavaty | http://2014.zeronights.org/assets/files/slides/racingwithdroids.pdf |
+| Countering mobile malware in CSP’s network Android honeypot as anti-fraud solution | ZeroNights 2014 | 13th-14th November 2014 | Denis Gorchakov, Nikolay Goncharov | http://2014.zeronights.org/assets/files/slides/android_new.zip |
