@@ -9,6 +9,7 @@
 | Reconstructing Dalvik Applications (Google Android) | SyScan 2009  | 02nd-03rd July 2009 | Marc Schonefeld | https://syscan.org/index.php/download/get/38d3739861e3e9ef8ee4d07d22c9a8be/SyScan09_Singapore_Slides.zip |
 | Exploratory Android Surgery | Black Hat USA 2009  | 29th-30th July 2009 | Jesse Burns | http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-SLIDES.pdf |
 | Fuzzing the Phone in your Phone | Black Hat USA 2009  | 29th-30th July 2009 | Charlie Miller & Collin Mulliner | http://www.blackhat.com/presentations/bh-usa-09/MILLER/BHUSA09-Miller-FuzzingPhone-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/MILLER/BHUSA09-Miller-FuzzingPhone-SLIDES.pdf |
+| Android Hax | SummerCon 2010 | 18th-20th June 2010 | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
 | Reconstructing Dalvik applications | HiTB Dubai 2010  |  | Marc Schonefeld | http://conference.hitb.org/hitbsecconf2010dxb/materials/D2%20-%20Marc%20Schonefeld%20-%20undx2.pdf |
 | Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  |  | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
 | Taming Information-Stealing Smartphone Applications (on Android) | TRUST 2011 |  | Yajin Zhou, Xinwen Zhang, Xuxian Jiang & Vincent W. Freeh | http://www.cs.ncsu.edu/faculty/jiang/pubs/TRUST11.pdf |
@@ -48,7 +49,6 @@
 | Into The Droid - Gaining Access to Android User Data | Defcon 2012 |  | Thomas Cannon | https://www.defcon.org/images/defcon-20/dc-20-presentations/Cannon/DEFCON-20-Cannon-Into-The-Droid.pdf |
 | Fast, Scalable Detection of “Piggybacked” Mobile Applications | CODASPY 2013 |  | Wu Zhou, Yajin Zhou, Michael Grace, Xuxian Jiang & Shihong Zou | http://www.csc.ncsu.edu/faculty/jiang/pubs/CODASPY13.pdf |
 | Playing Hide and Seek with Dalvik Executables | Hacktivity 2013 |  | Axelle Apvrille | https://www.fortiguard.com/uploads/general/Hidex_Paper.pdf |
-| Android Hax | SummerCon 2010 |  | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
 | Team JOCH vs Android: The Ultimate Showdown | ShmooCon 2011 |  | Jon Oberheide and Zach Lanier | https://jon.oberheide.org/files/shmoo11-teamjoch.pdf |
 | Dissecting the Android Bouncer | SummerCon 2012 |  | Jon Oberheide and Charlie Miller | https://jon.oberheide.org/files/summercon12-bouncer.pdf |
 | "I Know Kung-Fu!": Analyzing Mobile Malware | H2HC 2011 |  | Alex Kirk | http://www.h2hc.org.br/repositorio/2011/files/Alex.en.pdf |
