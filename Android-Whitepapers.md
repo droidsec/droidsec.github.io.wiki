@@ -9,9 +9,12 @@
 | Reconstructing Dalvik Applications (Google Android) | SyScan 2009  | 02nd-03rd July 2009 | Marc Schonefeld | https://syscan.org/index.php/download/get/38d3739861e3e9ef8ee4d07d22c9a8be/SyScan09_Singapore_Slides.zip |
 | Exploratory Android Surgery | Black Hat USA 2009  | 29th-30th July 2009 | Jesse Burns | http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-SLIDES.pdf |
 | Fuzzing the Phone in your Phone | Black Hat USA 2009  | 29th-30th July 2009 | Charlie Miller & Collin Mulliner | http://www.blackhat.com/presentations/bh-usa-09/MILLER/BHUSA09-Miller-FuzzingPhone-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/MILLER/BHUSA09-Miller-FuzzingPhone-SLIDES.pdf |
+| Reconstructing Dalvik applications | HiTB Dubai 2010  | 19th-22nd April 2010 | Marc Schonefeld | http://conference.hitb.org/hitbsecconf2010dxb/materials/D2%20-%20Marc%20Schonefeld%20-%20undx2.pdf |
 | Android Hax | SummerCon 2010 | 18th-20th June 2010 | Jon Oberheide | https://jon.oberheide.org/files/summercon10-androidhax-jonoberheide.pdf |
-| Reconstructing Dalvik applications | HiTB Dubai 2010  |  | Marc Schonefeld | http://conference.hitb.org/hitbsecconf2010dxb/materials/D2%20-%20Marc%20Schonefeld%20-%20undx2.pdf |
-| Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  |  | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
+| More Bugs In More Places: Secure Development On Moble Platforms | Black Hat USA 2010 | 28th-29th July 2010 | David Kane-Parry | http://www.cio.wisc.edu/mbimp-deck.pdf |
+| These Aren't the Permissions You're Looking For | Defcon 18 2010 | 30th July - 01st August 2010 | Anthony Lineberry, David Luke Richardson
+& Tim Wyatt | https://www.defcon.org/images/defcon-18/dc-18-presentations/Lineberry/DEFCON-18-Lineberry-Not-The-Permissions-You-Are-Looking-For.pdf |
+| Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  | 08th-11th November 2010 | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
 | Taming Information-Stealing Smartphone Applications (on Android) | TRUST 2011 |  | Yajin Zhou, Xinwen Zhang, Xuxian Jiang & Vincent W. Freeh | http://www.cs.ncsu.edu/faculty/jiang/pubs/TRUST11.pdf |
 | Don't Root Robots | BSides Detroit 2011  |  | Jon Oberheide & Zach Lanier | https://jon.oberheide.org/files/bsides11-dontrootrobots.pdf |
 | AndBug - A Scriptable Debugger for Android's Dalvik Virtual Machine | Recon 2011  | 08th-11th July 2011 | Scott Dunlop | https://github.com/swdunlop/AndBug/blob/master/info/AndBug-RECON-2011.pdf https://github.com/swdunlop/AndBug |
