@@ -2,8 +2,13 @@
 
 |       Title                       |     Notes    | Release Date | Authors |        Links               |
 | --------------------------------- | ------------ | ------------ | ------- | -------------------------- |
-| Android Forensics | Mobile Forensics World 2009  |  | Andrew Hoog | https://viaforensics.com/wpinstall/wp-content/uploads/2009/08/Android-Forensics-Andrew-Hoog-viaForensics.pdf |
-| Exploratory Android Surgery | Black Hat USA 2009  |  | Jesse Burns | http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-SLIDES.pdf |
+| Pulling a John Connor: Defeating Android | ShmooCon 2009  | 06th-08th February 2009 | Charlie Miller | www.openrce.org/repositories/users/camill8/shmoocon09.ppt |
+| A Look at a Modern Mobile Security Model: Google's Android | CanSecWest 2009  | 16th-20th March 2009 | Jon Oberheide | https://jon.oberheide.org/files/cansecwest09-android.pdf |
+| Multiplatform Iphone/Android Shellcode, and other smart phone insecurities | CanSecWest 2009  | 16th-20th March 2009 | Alfredo Ortega & Nico Economou | https://cansecwest.com/csw09/csw09-ortega-economou.pdf |
+| Android Forensics | Mobile Forensics World 2009  | 28th-29th May 2009 | Andrew Hoog | https://viaforensics.com/wpinstall/wp-content/uploads/2009/08/Android-Forensics-Andrew-Hoog-viaForensics.pdf |
+| Reconstructing Dalvik Applications (Google Android) | SyScan 2009  | 02nd-03rd July 2009 | Marc Schonefeld | https://syscan.org/index.php/download/get/38d3739861e3e9ef8ee4d07d22c9a8be/SyScan09_Singapore_Slides.zip |
+| Exploratory Android Surgery | Black Hat USA 2009  | 29th-30th July 2009 | Jesse Burns | http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/BURNS/BHUSA09-Burns-AndroidSurgery-SLIDES.pdf |
+| Fuzzing the Phone in your Phone | Black Hat USA 2009  | 29th-30th July 2009 | Charlie Miller & Collin Mulliner | http://www.blackhat.com/presentations/bh-usa-09/MILLER/BHUSA09-Miller-FuzzingPhone-PAPER.pdf http://www.blackhat.com/presentations/bh-usa-09/MILLER/BHUSA09-Miller-FuzzingPhone-SLIDES.pdf |
 | Reconstructing Dalvik applications | HiTB Dubai 2010  |  | Marc Schonefeld | http://conference.hitb.org/hitbsecconf2010dxb/materials/D2%20-%20Marc%20Schonefeld%20-%20undx2.pdf |
 | Building Android Sandcastles in Android's Sandbox | Black Hat Abu Dhabi 2010  |  | Nils | http://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-slides.pdf https://media.blackhat.com/bh-ad-10/Nils/Black-Hat-AD-2010-android-sandcastle-wp.pdf |
 | Taming Information-Stealing Smartphone Applications (on Android) | TRUST 2011 |  | Yajin Zhou, Xinwen Zhang, Xuxian Jiang & Vincent W. Freeh | http://www.cs.ncsu.edu/faculty/jiang/pubs/TRUST11.pdf |
