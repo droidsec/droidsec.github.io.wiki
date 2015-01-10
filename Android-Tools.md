@@ -3,6 +3,7 @@
 * [ApkTool] (https://code.google.com/p/android-apktool/)
 * [Procyon](https://bitbucket.org/mstrobel/procyon/wiki/Java%20Decompiler)
 * [DexInspector](http://zairon.wordpress.com/2012/12/04/dex-inspector-online/)
+* [BytecodeViewer](https://github.com/Konloch/bytecode-viewer)
 * [Volatility] (http://code.google.com/p/volatility/wiki/AndroidMemoryForensics)
 * [Drozer](https://github.com/mwrlabs/drozer)
 * [ADBI] (https://github.com/crmulliner/adbi)
