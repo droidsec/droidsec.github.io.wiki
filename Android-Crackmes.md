@@ -9,5 +9,7 @@
 * [Hack.Lu 2011 - Space Station 0xB321054A](http://shell-storm.org/repo/CTF/Hacklu-2011/Reversing/Space%20Station%200xB321054A%20(300)/)
 * [C0C0N 2011 - RE level 100](http://www.nullcon.net/challenge/c0c0n/data/cocon_apk.zip)
 * [Nullcon HackIM 2012 - RE 300](http://www.nullcon.net/challenge/data/Null%20Mobile.apk)
+* [Insomni'Hack 2012 Android Challenge](http://wikisec.free.fr/papers/insomnidroid.apk)
+* [Hashdays 2012 Android Challenge](http://wikisec.free.fr/papers/hashdays-challenge.apk)
 * [GreHack 2012 - GrehAndroidMe](http://repo.shell-storm.org/CTF/GreHack-2012/reverse_engineering/100-GrehAndroidMe.apk/)
 * [DRG Online Challenge September 2013](https://www.dragonresearchgroup.org/challenges/201309/)
