@@ -1,1 +1,0 @@
-NOTE: The droidsec Wiki has been merged into the main site. Please go [here](http://www.droidsec.org/wiki/) to view it or [here](https://github.com/droidsec/droidsec.github.io/blob/master/wiki/index.md) to edit.
